@@ -116,7 +116,7 @@ python -m streamlit run app.py   # démo web (optionnelle)
 
 Python, Pillow, NumPy, pandas, scikit-image, scikit-learn, XGBoost, matplotlib, imagehash, joblib, Tkinter, Streamlit.
 
-## Auteurs
+## Auteur
 
 Ghlissi Samar
 
