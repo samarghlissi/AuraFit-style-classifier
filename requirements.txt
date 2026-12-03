@@ -1,0 +1,13 @@
+opencv-python
+numpy
+pandas
+scikit-image
+scikit-learn
+xgboost
+matplotlib
+seaborn
+tqdm
+imagehash
+Pillow
+joblib
+streamlit
