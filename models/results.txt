@@ -1,0 +1,17 @@
+Validation croisée (F1 macro) :
+  RandomForest: 0.590
+  SVM: 0.535
+  XGBoost: 0.594
+
+Meilleur modèle : XGBoost
+
+                   precision    recall  f1-score   support
+
+ audacieux_motifs       0.71      0.79      0.75        19
+      formel_chic       0.50      0.45      0.47        20
+      minimaliste       0.54      0.35      0.42        20
+streetwear_casual       0.65      0.89      0.76        19
+
+         accuracy                           0.62        78
+        macro avg       0.60      0.62      0.60        78
+     weighted avg       0.60      0.62      0.60        78
